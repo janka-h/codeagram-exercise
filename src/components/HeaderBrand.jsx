@@ -1,0 +1,13 @@
+import { CodeXml } from "lucide-react";
+
+export default function HeaderBrand() {
+  return (
+    <a className="brand" href="/">
+      <span className="brand-mark">
+        <CodeXml size={20} strokeWidth={2} />
+      </span>
+      <span className="brand-title">Codeagram</span>
+      <span className="brand-subtutle">Share your coding moments</span>
+    </a>
+  );
+}
